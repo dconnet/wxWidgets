@@ -82,6 +82,11 @@ Here is the list of the files, for reference:
   in `include/wx/version.h` and append the same suffix to `wxVERSION_STRING`
   there. Don't forget to revert both changes after the release.
 
+Extra steps when major or minor version changes:
+
+* Update `DOCSET_BUNDLE_ID` in `docs/doxygen/Doxyfile`.
+* Update `docs/index.md` in the website repository.
+
 Commit the changes and tag the release using your GPG key:
 
     git tag -s -m 'Tag X.Y.Z release' vX.Y.Z
